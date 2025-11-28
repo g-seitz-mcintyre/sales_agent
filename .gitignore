@@ -1,0 +1,8 @@
+/.venv
+/output
+.env
+*.txt
+test.py
+test.ipynb
+/__pycache__
+
