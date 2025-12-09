@@ -1,11 +1,11 @@
 import os
 
-import pandas as pd  # <-- NEW
+import pandas as pd
 from dotenv import load_dotenv
 from mcp import StdioServerParameters, stdio_client
 from strands import Agent
 from strands.tools.mcp import MCPClient
-from strands_tools import calculator, current_time, file_write, http_request, retrieve
+from strands_tools import calculator, current_time, http_request, retrieve
 
 from prompts import research_agent_prompt
 
